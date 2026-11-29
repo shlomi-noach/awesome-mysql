@@ -111,6 +111,7 @@ This list accepts and encourages pull requests. See [CONTRIBUTING](https://githu
 - [PHP mysqlnd](https://www.php.net/manual/en/book.mysqlnd.php) - MySQL native driver for PHP.
 - [PyMySQL](https://github.com/PyMySQL/PyMySQL) - MySQL database connector for Python.
 - [Ruby Mysql2 gem](https://github.com/brianmario/mysql2) - MySQL driver for Ruby and Rails projects.
+- [rustmy](https://github.com/M4RC0Sx/rustmy) - MySQL and MariaDB driver for Python written in Rust, with DB-API 2.0 and asyncio support.
 - [MyZql](https://github.com/speed2exe/myzql) - MySQL and MariaDB driver in native Zig.
 - [wtx](https://github.com/c410-f3r/wtx) - Client for MySQL/MariaDB/Percona written in Rust
 
