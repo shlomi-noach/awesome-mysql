@@ -173,6 +173,7 @@ This list accepts and encourages pull requests. See [CONTRIBUTING](https://githu
 
 - [MCP MariaDB Server](https://github.com/MariaDB/mcp) - the official MariaDB MCP server.
 - [MySQL MCP Server](https://github.com/askdba/mysql-mcp-server) - Advanced MCP server exposing MySQL via the Model Context Protocol
+- [PlanetScale MySQL Status MCP](https://github.com/theluckystrike/planetscale-mysql-status-mcp) - Open-source MCP server for live PlanetScale MySQL and Vitess operational status, regional health, and incident feeds.
 - [TiDB MCP Server](https://pingcap.github.io/ai/integrations/tidb-mcp-server/) - MCP Server for TiDB.
 
 ## Proxy
