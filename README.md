@@ -204,6 +204,7 @@ This list accepts and encourages pull requests. See [CONTRIBUTING](https://githu
 - [Acra](https://github.com/cossacklabs/acra) - SQL database protection suite: strong selective encryption, SQL injections prevention, intrusion detection system.
 - [myanon](https://github.com/ppomes/myanon) - Streaming anonymizer for MySQL dump files, reading mysqldump output from stdin and writing anonymized data to stdout. Supports deterministic hashing, fixed values, JSON field anonymization, and Python extensions.
 - [myldapsync](https://github.com/6eh01der/myldapsync) - Synchronize MySQL or MariaDB users with users in an LDAP directory.
+- [pgveil](https://pgveil.com) - Deterministic database masking, relational subsetting, and PII redaction CLI for MySQL/MariaDB (Commercial Software).
 
 ## Server
 
