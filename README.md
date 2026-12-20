@@ -254,4 +254,5 @@ Projects that are known to be non-production and yet have either traction or sub
 
 - [InnoDump](https://github.com/PrzemekMalkowski/innodump) - Offline dump utility for InnoDB, MyISAM and MyRocks.
 - [masume](https://github.com/masumedb/masume) - Keyboard-first terminal database client with AI chat and an MCP server.
+- [migration-rehearsal](https://github.com/Bishu00102/migration-rehearsal) - Rehearses schema migrations on a throwaway copy of a database: runs up, down and up again, and reports rollback drift, data loss and blocking metadata locks.
 - [VillageSQL](https://github.com/villagesql/villagesql-server) - A drop-in replacement for MySQL with extensions for the agentic AI era.
