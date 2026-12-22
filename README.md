@@ -88,6 +88,7 @@ This list accepts and encourages pull requests. See [CONTRIBUTING](https://githu
 *MySQL sample configuration and advisors*
 
 - [mysql-compatibility-config](https://github.com/morgo/mysql-compatibility-config) - make MySQL configuration behave more like newer (or older) releases of MySQL.
+- [NoctHost Database Config Generator](https://nocthost.com/tools/database-config-generator) - free browser-based drop-in config generator for MySQL 8.4 LTS and MariaDB 11.4 LTS sized by RAM, vCPU, NVMe/SSD storage, and durability.
 
 ## Connectors
 
