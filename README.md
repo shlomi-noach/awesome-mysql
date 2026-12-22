@@ -252,6 +252,7 @@ This list accepts and encourages pull requests. See [CONTRIBUTING](https://githu
 
 Projects that are known to be non-production and yet have either traction or substance that warrants exposure.
 
+- [Filament](https://github.com/galaxy-io/filament) - Data replication engine written in Go that streams MySQL changes with CDC, or runs full and incremental loads, into warehouses, Apache Iceberg and other databases, with durable checkpoints and batch verification
 - [InnoDump](https://github.com/PrzemekMalkowski/innodump) - Offline dump utility for InnoDB, MyISAM and MyRocks.
 - [masume](https://github.com/masumedb/masume) - Keyboard-first terminal database client with AI chat and an MCP server.
 - [VillageSQL](https://github.com/villagesql/villagesql-server) - A drop-in replacement for MySQL with extensions for the agentic AI era.
