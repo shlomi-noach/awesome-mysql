@@ -254,4 +254,5 @@ Projects that are known to be non-production and yet have either traction or sub
 
 - [InnoDump](https://github.com/PrzemekMalkowski/innodump) - Offline dump utility for InnoDB, MyISAM and MyRocks.
 - [masume](https://github.com/masumedb/masume) - Keyboard-first terminal database client with AI chat and an MCP server.
+- [Universal Admin](https://github.com/technoprodev/universal-admin) - Web-based database tool in one Go binary for MySQL, PostgreSQL, SQLite and SQL Server, where people log in with their own database accounts.
 - [VillageSQL](https://github.com/villagesql/villagesql-server) - A drop-in replacement for MySQL with extensions for the agentic AI era.
