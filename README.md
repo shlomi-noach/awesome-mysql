@@ -254,4 +254,5 @@ Projects that are known to be non-production and yet have either traction or sub
 
 - [InnoDump](https://github.com/PrzemekMalkowski/innodump) - Offline dump utility for InnoDB, MyISAM and MyRocks.
 - [masume](https://github.com/masumedb/masume) - Keyboard-first terminal database client with AI chat and an MCP server.
+- [mysql-to-bigquery-schema](https://github.com/Quayen-Technologies/mysql-to-bigquery-schema) - Converts MySQL CREATE TABLE statements into BigQuery DDL or a JSON schema, with type mapping for unsigned BIGINT, wide DECIMALs, ENUM/SET and spatial types.
 - [VillageSQL](https://github.com/villagesql/villagesql-server) - A drop-in replacement for MySQL with extensions for the agentic AI era.
