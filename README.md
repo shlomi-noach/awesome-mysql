@@ -255,4 +255,5 @@ Projects that are known to be non-production and yet have either traction or sub
 
 - [InnoDump](https://github.com/PrzemekMalkowski/innodump) - Offline dump utility for InnoDB, MyISAM and MyRocks.
 - [masume](https://github.com/masumedb/masume) - Keyboard-first terminal database client with AI chat and an MCP server.
+- [sql-rewrite-scorecard](https://github.com/zuhalsicim/sql-rewrite-scorecard) - formally verified (Lean 4 + Python) static analyzer catching unsound SQL three-valued logic (NULL) query rewrites across MySQL, PostgreSQL, and SQLite.
 - [VillageSQL](https://github.com/villagesql/villagesql-server) - A drop-in replacement for MySQL with extensions for the agentic AI era.
