@@ -127,6 +127,7 @@ This list accepts and encourages pull requests. See [CONTRIBUTING](https://githu
 
 *Tools to support MySQL-related development*
 
+- [Atlas](https://github.com/ariga/atlas) - Schema-as-code tool for MySQL and MariaDB, with declarative and versioned migrations
 - [Flywaydb](https://github.com/flyway/flyway) - Database migrations; Evolve your database schema easily and reliably across all your instances
 - [dbsafe](https://github.com/nethalo/dbsafe) - Pre-execution safety analysis for MySQL DDL/DML operations
 - [Liquibase](https://github.com/liquibase/liquibase) - Source control for your database
