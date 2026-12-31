@@ -255,4 +255,5 @@ Projects that are known to be non-production and yet have either traction or sub
 
 - [InnoDump](https://github.com/PrzemekMalkowski/innodump) - Offline dump utility for InnoDB, MyISAM and MyRocks.
 - [masume](https://github.com/masumedb/masume) - Keyboard-first terminal database client with AI chat and an MCP server.
+- [MyLiteDB](https://github.com/Lior-Altarescu/mylitedb) - disposable MySQL-compatible test databases with in-memory forks and a local TCP server.
 - [VillageSQL](https://github.com/villagesql/villagesql-server) - A drop-in replacement for MySQL with extensions for the agentic AI era.
